@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: "Engineering Ethics in the Boeing 737 MAX"
